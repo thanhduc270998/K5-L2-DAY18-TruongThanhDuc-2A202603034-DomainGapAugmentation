@@ -1,0 +1,22 @@
+{
+  "note": "Bật augmentation đơn giản gồm lật ngang, đổi sáng màu, dịch và thu phóng để tăng đa dạng ảnh.",
+  "real": 3,
+  "synth": {
+    "count": 100,
+    "night": 0,
+    "rain": 0,
+    "fog": 0
+  },
+  "augment": {
+    "fliplr": 0.5,
+    "hsv_h": 0.015,
+    "hsv_s": 0.4,
+    "hsv_v": 0.3,
+    "translate": 0.1,
+    "scale": 0.3
+  },
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

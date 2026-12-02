@@ -1,0 +1,90 @@
+{
+  "name": "thu4",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Bật thêm mosaic để ghép nhiều cảnh giúp model nhận diện vật thể nhỏ và bị che tốt hơn.",
+    "real": 3,
+    "synth": {
+      "count": 100,
+      "night": 0,
+      "rain": 0,
+      "fog": 0
+    },
+    "augment": {
+      "fliplr": 0.5,
+      "hsv_h": 0.015,
+      "hsv_s": 0.4,
+      "hsv_v": 0.3,
+      "translate": 0.1,
+      "scale": 0.3,
+      "mosaic": 0.7
+    },
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 90,
+    "synth": 100,
+    "augmented": 0
+  },
+  "device": "0",
+  "train_seconds": 80,
+  "labels": "7ef4f98ce88a",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 24,
+        "tp": 11,
+        "fp": 14,
+        "ap50": 34.6,
+        "recall": 45.8,
+        "precision": 44.0
+      },
+      "car": {
+        "support": 102,
+        "tp": 60,
+        "fp": 8,
+        "ap50": 70.8,
+        "recall": 58.8,
+        "precision": 88.2
+      },
+      "all": {
+        "support": 126,
+        "tp": 71,
+        "fp": 22,
+        "ap50": 52.7,
+        "recall": 56.3,
+        "precision": 76.3
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 25,
+        "fp": 1,
+        "ap50": 99.9,
+        "recall": 96.2,
+        "precision": 96.2
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 47,
+        "fp": 1,
+        "ap50": 100.0,
+        "recall": 97.9,
+        "precision": 97.9
+      }
+    }
+  }
+}
